@@ -17,6 +17,6 @@ yes
 
 Feel free to:
 
- ![🔍](assets/search-icon.svg) Bite our repos (they don't explore, usually XD)
+ ![🔍](https://raw.githubusercontent.com/14ag/14ag/banner/search-icon.svg) Bite our repos (they don't explore, usually XD)
 
 [start here](https://github.com/14ag?tab=repositories)
